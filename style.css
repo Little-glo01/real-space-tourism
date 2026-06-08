@@ -1,4 +1,119 @@
- 
+/* font-family: 'barlow', sans-serif; */
+    /* font-family: 'barlow condensed', sans-serif; */
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-image: url("background-home-desktop.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 580px;
+}
+header{
+    display: flex;
+    margin-top: 30px;
+    padding-left: 50px;
+    letter-spacing: 0.2rem;
+}
+.logo{
+    margin-top: 20px;
+}
+.line{
+    height: 0.9px;
+    background-color: rgb(34, 36, 48);
+    margin-left: 40px;
+    flex: 1;
+    margin-top: 45px;
+}
+span{
+    font-weight: bold;
+    color: rgb(255, 255, 253);
+    margin-right: 5px;
+}
+.navbar{
+    display: flex;
+    justify-content: right;
+    border: 1px solid rgb(27, 37, 49, 0.4);
+    background-color: rgb(27, 37, 49, 0.4);
+    gap: 40px;
+    list-style: none;
+    padding: 30px 160px 30px 110px;
+    position: relative;
+}
+.navbar a{
+    text-decoration: none;
+    color: rgb(168, 180, 196);
+    font-size: 18px;
+    position: relative;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+    font-family: 'barlow condensed', sans-serif;
+}
+.navbar a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -29px;
+    width: 0;
+    height: 2px;
+    background-color: rgb(255, 255, 253);
+    transition: width 0.3s;
+}
+.navbar a:hover::after {
+    width: 100%;
+}
+.main2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.space{
+    width: 50%;
+    padding:180px 390px 120px 130px;
+}
+h1{
+    font-size: 8rem;
+    text-transform: uppercase;
+    color: rgb(255, 255, 253);
+    font-weight: 400;
+    font-family: 'bellefair',serif;
+    margin-bottom: 30px;
+    margin-top: 15px;
+    
+}
+h3{
+    font-size: 2rem;
+    text-transform: uppercase;
+    color: rgb(168, 180, 196);
+    font-weight: 100;
+    font-family: 'barlow condensed', sans-serif;
+}
+p{
+    font-size: 1.1rem;
+    color: rgb(168, 180, 196);
+    font-weight: 100;
+    font-family: 'barlow', sans-serif;
+    line-height: 1.5rem;
+}
+.explore{
+    width: 50%; 
+}
+.explore button{
+    border: 1px solid white;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50%;
+    padding: 110px 70px;
+    margin: 120px 0px 0px 30px;
+}
+h2{
+    font-size: 2.4rem;
+    text-transform: uppercase;
+    font-weight: 400;
+    font-family: 'barlow condensed', sans-serif;
+    color: rgb(82, 81, 86);
+} 
  body{
     background-image: url('starter-code/assets/crew/background-crew-desktop.jpg');
     background-repeat: no-repeat;
