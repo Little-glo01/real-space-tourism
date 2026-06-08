@@ -1,0 +1,166 @@
+
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-image: url("background-destination-desktop.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 580px;
+}
+header{
+    display: flex;
+    margin-top: 30px;
+    padding-left: 50px;
+    letter-spacing: 0.2rem;
+}
+.logo{
+    margin-top: 20px;
+}
+.line{
+    height: 0.9px;
+    background-color: rgb(34, 36, 48);
+    margin-left: 40px;
+    flex: 1;
+    margin-top: 45px;
+}
+span{
+    font-weight: bold;
+    color: rgb(255, 255, 253);
+    margin-right: 5px;
+}
+.navbar{
+    display: flex;
+    justify-content: right;
+    border: 1px solid rgb(27, 37, 49, 0.7);
+    background-color: rgb(27, 37, 49, 0.6);
+    gap: 40px;
+    list-style: none;
+    padding: 30px 160px 30px 110px;
+    position: relative;
+}
+.navbar a{
+    text-decoration: none;
+    color: rgb(168, 180, 196);
+    font-size: 18px;
+    position: relative;
+    text-transform: uppercase;
+    font-family: 'barlow condensed', sans-serif;
+}
+.navbar a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -29px;
+    width: 0;
+    height: 2px;
+    background-color: rgb(255, 255, 253);
+    transition: width 0.3s ease;
+}
+.navbar a:hover::after {
+    width: 100%;
+}
+.mainbody{
+    display: flex;
+    justify-content: center;
+}
+.display{
+    width: 50%;
+    margin: 50px 0px 30px 150px;
+    letter-spacing: 0.2rem;
+}
+b{
+    color: rgb(34, 36, 48);
+    margin-right: 5px;
+}
+.display img{
+    width: 340px;
+    margin-top: 68px;
+    margin-left: 50px;
+}
+h2{
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    color: rgb(255, 255, 253);
+    font-family: 'barlow condensed', sans-serif;
+    font-weight: 300;
+}
+h1{
+    font-size: 4.3rem;
+    text-transform: uppercase;
+    font-family: 'bellefair', serif;
+    font-weight: 400;
+    color: rgb(255, 255, 255);
+    margin: 20px 0px;
+}
+p{
+    font-size: 0.9rem;
+    color: rgb(168, 180, 196);
+    font-weight: 100;
+    font-family: 'barlow', sans-serif;
+    line-height: 1.5rem;
+    margin-bottom: 50px;
+}
+.line2{
+    height: 0.9px;
+    background-color: rgb(34, 36, 48);
+    flex: 1;
+}
+.navdisplay{
+    margin: 140px 0px 0px 210px;
+}
+.nav-text{
+    width: 60%;
+}
+.navdis{
+    display: flex;
+    justify-content: left;
+    gap: 30px;
+    list-style: none;
+    position: relative;
+}
+.navdis a{
+    text-decoration: none;
+    color: rgb(168, 180, 196);
+    font-size: 13px;
+    position: relative;
+    text-transform: uppercase;
+    font-family: 'barlow condensed', sans-serif;
+}
+.navdis a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    width: 0;
+    height: 2px;
+    background-color: rgb(255, 255, 253);
+    transition: width 0.3s ;
+}
+.navdis a:hover::after {
+    width: 100%;
+}
+.detail{
+    display: flex;
+    margin-top: 20px;
+}
+.avg{
+    margin-right: 70px;
+}
+.tex{
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: rgb(168, 180, 196);
+    font-weight: 300;
+    font-family: 'barlow condensed', sans-serif;
+    margin-bottom: 7px;
+}
+.dow{
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    color: rgb(255, 255, 253);
+    font-weight: 400;
+    font-family: 'bellefair', serif;
+}
